@@ -1,1 +1,0 @@
-**Plan for what fields there should be in data metrics database.**
