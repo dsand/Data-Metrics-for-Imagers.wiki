@@ -16,6 +16,9 @@ Image and header keyword associated fields
 * OBSERVER -- Who took the data at the telescope?
 * PIXSCAL1, PIXSCAL2 -- pixels scale of detector.  Is this too redundant, can we glean this info from CCDSUM and INSTRUME, DETNAME?
 * GAIN keywords -- for 90Prime, these all seem to be in the primary header.  Does GAIN4 keyword correspond to IM4 extension?
-
+* RDNOIS keywords -- same as above.
+* PROPID -- proposal ID.
+* READ_SPD -- Readout speed.  Is it in kilopixels/s?
+* AIRMASS -- Airmass of observations.  Is this at beginning of observation, or end?
 
 
