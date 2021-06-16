@@ -15,7 +15,7 @@ Image and header keyword associated fields
 * DEWAR or DETNAME -- This will help us keep track of old vs. new 90Prime?
 * OBSERVER -- Who took the data at the telescope?
 * PIXSCAL1, PIXSCAL2 -- pixels scale of detector.  Is this too redundant, can we glean this info from CCDSUM and INSTRUME, DETNAME?
-
+* GAIN keywords -- for 90Prime, these all seem to be in the primary header.  Does GAIN4 keyword correspond to IM4 extension?
 
 
 
