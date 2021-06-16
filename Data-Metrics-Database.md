@@ -20,5 +20,11 @@ Image and header keyword associated fields
 * PROPID -- proposal ID.
 * READ_SPD -- Readout speed.  Is it in kilopixels/s?
 * AIRMASS -- Airmass of observations.  Is this at beginning of observation, or end?
-
-
+* AZIMUTH -- Telescope azimuth (degrees)
+* ELEVAT -- Telescope elevation (degrees)
+* DOME -- Dome position (degrees)
+* FILTER -- Filter name
+* RA, DEC -- strings for RA and DEC commanded position.  Could/should be checked agains CRVAL1, CRVAL2
+* FOCUSVAL -- Focus value of three LVDT's.  Do they correspond to LVDT A, B, C?  Is this from beginning of exposure?
+* HA -- Hour Angle
+* INDP -- 
