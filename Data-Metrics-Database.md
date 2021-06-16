@@ -11,4 +11,11 @@ Image and header keyword associated fields
 * EXPTIME -- Exposure time in seconds.
 * IMAGETYP -- 'object' or 'bias' or 'flat'.  Is there something else we want?  Could imagine: 'DOMEFLAT', 'SKYFLAT' 'FOCUS'
 * OBJECT -- Nominally the object name, but also includes 'Focus', 'Zero' and similar things.  The OBJECT and IMAGETYP keywords may play together in combination for aspects of the pipeline.  For instance, if IMAGETYP='object' and OBJECT='focus' then we might not want to measure the image quality, sky background, etc.
+* INSTRUME -- Instrument name
+* DEWAR or DETNAME -- This will help us keep track of old vs. new 90Prime?
+* OBSERVER -- Who took the data at the telescope?
+* PIXSCAL1, PIXSCAL2 -- pixels scale of detector.  Is this too redundant, can we glean this info from CCDSUM and INSTRUME, DETNAME?
+
+
+
 
