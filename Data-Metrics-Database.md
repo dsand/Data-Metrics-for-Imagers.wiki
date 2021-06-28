@@ -8,6 +8,8 @@ Image and header keyword associated fields
 * NAMPS -- Number of amplifiers.
 * DATE-OBS -- UTC Calendar data when shutter opened.  Should be combined with TIME-OBS.
 * TIME-OBS -- UTC time at start of exposure.  Should be combined with DATE-OBS.
+* JD -- Julian date of observation.
+* LST -- Local Sidereal time of observation.
 * EXPTIME -- Exposure time in seconds.
 * IMAGETYP -- 'object' or 'bias' or 'flat'.  Is there something else we want?  Could imagine: 'DOMEFLAT', 'SKYFLAT' 'FOCUS'
 * OBJECT -- Nominally the object name, but also includes 'Focus', 'Zero' and similar things.  The OBJECT and IMAGETYP keywords may play together in combination for aspects of the pipeline.  For instance, if IMAGETYP='object' and OBJECT='focus' then we might not want to measure the image quality, sky background, etc.
@@ -27,4 +29,10 @@ Image and header keyword associated fields
 * RA, DEC -- strings for RA and DEC commanded position.  Could/should be checked agains CRVAL1, CRVAL2
 * FOCUSVAL -- Focus value of three LVDT's.  Do they correspond to LVDT A, B, C?  Is this from beginning of exposure?
 * HA -- Hour Angle
-* INDP -- 
+* INDP -- Inside dewpoint
+* INH -- Inside humidity
+* INT -- Inside temperature
+* MCELLDP -- Mirror Cell Dewpoint
+* MCELLH -- Mirror Cell humidity
+* MCELLT -- Mirror cell temperature
+
