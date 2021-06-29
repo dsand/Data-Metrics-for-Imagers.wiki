@@ -39,3 +39,10 @@ Image and header keyword associated fields
 
 Many of the keywords above, especially those recording temperature, humidity, etc are not in all images.  It is not clear why.
 
+**Bias or zero frames**
+
+In addition to keywords above, we will need:
+
+* Mean value -- Mean value of bias frame after overscan subtraction.  Should be measured for each amp on each chip.
+* Standard deviation -- standard deviation of bias frame.  Should be measured for each amp on each chip.
+* Number of bad pixels -- Maybe choose this as number of pixels more than 10 standard deviations away from mean.
