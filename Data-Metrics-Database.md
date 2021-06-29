@@ -8,7 +8,7 @@ Image and header keyword associated fields
 * NAMPS -- Number of amplifiers.
 * DATE-OBS -- UTC Calendar data when shutter opened.  Should be combined with TIME-OBS.
 * TIME-OBS -- UTC time at start of exposure.  Should be combined with DATE-OBS.
-* JD -- Julian date of observation.
+* JD or JULIAN -- Julian date of observation.
 * LST -- Local Sidereal time of observation.
 * EXPTIME -- Exposure time in seconds.
 * IMAGETYP -- 'object' or 'bias' or 'flat'.  Is there something else we want?  Could imagine: 'DOMEFLAT', 'SKYFLAT' 'FOCUS'
@@ -29,11 +29,13 @@ Image and header keyword associated fields
 * RA, DEC -- strings for RA and DEC commanded position.  Could/should be checked agains CRVAL1, CRVAL2
 * FOCUSVAL -- Focus value of three LVDT's.  Do they correspond to LVDT A, B, C?  Is this from beginning of exposure?
 * HA -- Hour Angle
-Many of the keywords below do not seem to be in all data.  Some in 2018 data.
 * INDP -- Inside dewpoint
 * INH -- Inside humidity
 * INT -- Inside temperature
 * MCELLDP -- Mirror Cell Dewpoint
 * MCELLH -- Mirror Cell humidity
 * MCELLT -- Mirror cell temperature
+* CRVAL1, CRVAL2 -- this specifies the RA DEC in degrees.  Seems to be the same in all image extensions, but is not in primary extension.
+
+Many of the keywords above, especially those recording temperature, humidity, etc are not in all images.  It is not clear why.
 
