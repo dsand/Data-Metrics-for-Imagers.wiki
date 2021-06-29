@@ -51,9 +51,9 @@ In addition to keywords above, we will need:
 
 In addition to keywords above:
 
-*Modal value of flat field in all amps.  After overscan subtraction.
-*Mean value of flat field in all amps.
-*Standard deviation in all amps.
+* Modal value of flat field in all amps.  After overscan subtraction.
+* Mean value of flat field in all amps.
+* Standard deviation in all amps.
 
 **Focus frames**
 
