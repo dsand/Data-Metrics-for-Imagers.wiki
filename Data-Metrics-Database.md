@@ -29,6 +29,7 @@ Image and header keyword associated fields
 * RA, DEC -- strings for RA and DEC commanded position.  Could/should be checked agains CRVAL1, CRVAL2
 * FOCUSVAL -- Focus value of three LVDT's.  Do they correspond to LVDT A, B, C?  Is this from beginning of exposure?
 * HA -- Hour Angle
+Many of the keywords below do not seem to be in all data.  Some in 2018 data.
 * INDP -- Inside dewpoint
 * INH -- Inside humidity
 * INT -- Inside temperature
