@@ -47,6 +47,14 @@ In addition to keywords above, we will need:
 * Standard deviation -- standard deviation of bias frame.  Should be measured for each amp on each chip.
 * Number of bad pixels -- Maybe choose this as number of pixels more than 10 standard deviations away from mean.
 
+**Flatfield frames**
+
+In addition to keywords above:
+
+*Modal value of flat field in all amps.  After overscan subtraction.
+*Mean value of flat field in all amps.
+*Standard deviation in all amps.
+
 **Focus frames**
 
 Other than the header keywords, I think we can ignore focus frames.
